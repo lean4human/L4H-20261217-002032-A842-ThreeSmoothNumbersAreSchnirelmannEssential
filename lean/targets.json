@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002032-A842-ThreeSmoothNumbersAreSchnirelmannEssential",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9b446f436f8eb372f7412c2a253887cbae0c1bca0fe8a8f8c58c28418edeabbf",
+      "source": {
+        "revision": "b115ed5aea25a57032610c21a739e07a22ffda6f",
+        "path": "README.md",
+        "sha256": "775c1af863d5fedb787a1b65f17b13c9790428667a5a3ea9d68485e113bdd63c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Ruzsa (1999), the paragraph beginning “The simplest set with a chance to be an essential component”, quoted in the commentary to Erdős Problems no. 1146. The index also points to the 1999 conference booklet, Problem 1.19.",
+        "prior_credit": "Paul Erdős posed the question, as recorded by Imre Z. Ruzsa in 1999. The Formal Conjectures authors formulated the same question in Lean using Mathlib’s Schnirelmann density."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $A=\\{2^m3^n:m,n\\in\\mathbb Z_{\\ge 0}\\}$ be the set of 3-smooth positive integers. For $C\\subseteq\\mathbb Z_{\\ge 0}$, its Schnirelmann density is\n\n$$d_s(C)=\\inf_{N\\ge 1}\\frac{|C\\cap\\{1,\\ldots,N\\}|}{N},$$\n\nwhere $N$ runs over the positive integers. For sets $A$ and $B$ of positive integers, define\n\n$$A\\oplus B=\\{a+b:a\\in A\\cup\\{0\\},\\ b\\in B\\cup\\{0\\}\\}.$$\n\nIs $A$ an essential component for Schnirelmann density? Equivalently, does\n\n$$d_s(A\\oplus B)>d_s(B)$$\n\nhold for every $B\\subseteq\\mathbb Z_{>0}$ satisfying $0<d_s(B)<1$?",
+          "title": "Are the 3-smooth numbers an essential component for Schnirelmann density?",
+          "value": "A proof or a counterexample would settle whether adjoining the 3-smooth numbers by the normalized sumset operation raises every intermediate Schnirelmann density. The Lean statement fixes the exact initial segments and the role of zero."
+        },
+        "zh": {
+          "statement": "设 $A=\\{2^m3^n:m,n\\in\\mathbb Z_{\\ge 0}\\}$ 为三光滑正整数的集合。对 $C\\subseteq\\mathbb Z_{\\ge 0}$，其施尼雷尔曼密度定义为\n\n$$d_s(C)=\\inf_{N\\ge 1}\\frac{|C\\cap\\{1,\\ldots,N\\}|}{N},$$\n\n其中 $N$ 遍取正整数。对正整数集 $A$ 和 $B$，定义和集\n\n$$A\\oplus B=\\{a+b:a\\in A\\cup\\{0\\},\\ b\\in B\\cup\\{0\\}\\}.$$\n\n$A$ 是否为施尼雷尔曼密度的本质分量？也就是说，以下严格不等式\n\n$$d_s(A\\oplus B)>d_s(B)$$\n\n是否对每个满足 $0<d_s(B)<1$ 的集合 $B\\subseteq\\mathbb Z_{>0}$ 都成立？",
+          "title": "三光滑数集是否为施尼雷尔曼密度的本质分量？",
+          "value": "证明或反例将回答三光滑数集能否通过两边补零的和集运算严格提高所有介于零和一之间的施尼雷尔曼密度。Lean 命题明确了用于计算密度的初始区间和零在和集中的作用。"
+        }
+      }
+    }
+  }
 }
